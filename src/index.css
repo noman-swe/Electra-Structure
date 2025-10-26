@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+html {
+  color-scheme: light !important;
+  background-color: #ffffff;
+}
+:root {
+  color-scheme: light !important;
+}
+
+html.dark,
+:root.dark,
+body.dark {
+  color-scheme: light !important;
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+#root {
+  margin: 0;
+  padding: 0 !important;
+}
+
+@theme {
+  --color-primary: #1d2747;
+  --color-secondary: #dc3545;
+  --color-background-light: #ffffff;
+  --color-background-dark: #111827;
+  --color-surface-light: #f9fafb;
+  --color-surface-dark: #1f2937;
+  --color-text-light: #1f2937;
+  --color-text-dark: #f9fafb;
+  --color-muted-light: #6b7280;
+  --color-muted-dark: #9ca3af;
+  --font-display: Poppins, sans-serif;
+  --radius-custom-default: 0.5rem;
+}
+
+/*  */
+.hero-bg {
+  background-image: linear-gradient(
+      to right,
+      rgba(29, 39, 71, 0.8),
+      rgba(29, 39, 71, 0.6)
+    ),
+    url("image-hero-background.jpeg");
+}
+.contribute-bg {
+  background-image: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.1),
+      rgba(0, 0, 0, 0.1)
+    ),
+    url("image-contribute-background.jpeg");
+  background-size: cover;
+  background-position: center;
+}
+.gradient-bg {
+  background-image: linear-gradient(
+    to right,
+    rgba(239, 246, 255, 0.1),
+    rgba(254, 226, 226, 0.1)
+  );
+}
+.dark .gradient-bg {
+  background-image: linear-gradient(
+    to right,
+    rgba(31, 41, 55, 0.1),
+    rgba(55, 48, 163, 0.1)
+  );
+}
+.footer-bg {
+  background-image: url("image-footer-background.jpeg");
+  background-size: cover;
+  background-position: center;
+}
+.gradient-button {
+  background-image: linear-gradient(to right, #4f46e5, #d91c5c);
+}
